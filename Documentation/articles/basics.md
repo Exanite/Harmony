@@ -2,7 +2,7 @@
 
 In order to use Harmony to change the original applications functionality, you need to
 
-1. find a way to excute code inside the application or game (Injection or Mod support)
+1. find a way to execute code inside the application or game (Injection or Mod support)
 2. have the 0Harmony.dll file on disk
 3. reference the 0Harmony.dll from your project to use the API
 4. write patches in your code
